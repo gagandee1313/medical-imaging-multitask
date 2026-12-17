@@ -1,0 +1,8 @@
+__pycache__/
+*.pth
+*.pt
+static/uploads/
+Chest_Xray/
+Fracture/
+Heart_Echo/
+Heart_Echo_image/
